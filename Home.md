@@ -1,4 +1,4 @@
 information about:
 
-+ [enemies](enemies)
-+ [powerups](powerups)
++ [[enemies]]
++ [[powerups]]
