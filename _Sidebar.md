@@ -1,3 +1,3 @@
-[[Home]]
-+ [[Enemies]]
-+ [[Items]]
++ [[Home]]
+  + [[Enemies]]
+  + [[Items]]
