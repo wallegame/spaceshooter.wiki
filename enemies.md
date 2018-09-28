@@ -6,7 +6,7 @@ Enemies have these attributes:
 + **reload** in frames
 + **loot** with chances of dropping items
 
-## enemy 1
+## Basic
 [[https://github.com/wallegame/spaceshooter/blob/master/wiki/wiki_enemy1.png|alt=enemy1]]
 
 Most basic enemy in the game. Shoots 2 bullets forward.
@@ -15,12 +15,11 @@ Most basic enemy in the game. Shoots 2 bullets forward.
 |---|---|---|
 |8%|0.2|100|
 
-### loot
-10%: 8 coins or repairs
+loot:
++ 10%: 8 [[coins]] or [[repairs]]
++ 90%: 1 [[coin]] or [[repair]]
 
-90%: 1 coin or repair
-
-## enemy 2
+## Spreader
 [[https://github.com/wallegame/spaceshooter/blob/master/wiki/wiki_enemy2.png|alt=enemy2]]
 
 Fast enemy. Shoots lots of bullets horizontally.
@@ -29,12 +28,11 @@ Fast enemy. Shoots lots of bullets horizontally.
 |---|---|---|
 |4%|0.2|8|
 
-### loot
-50%: 1 [[boost]]
+loot:
++ 50%: 1 [[boost]]
++ 50%: 2 [[coins]]
 
-50%: 2 coins
-
-## enemies 3 and 4
+## Divers
 [[https://github.com/wallegame/spaceshooter/blob/master/wiki/wiki_enemy3-4.png|alt=enemies 3 4]]
 
 This enemies only spawn together. They shoot lots of bullets forward.
@@ -43,12 +41,11 @@ This enemies only spawn together. They shoot lots of bullets forward.
 |---|---|---|
 |1%|0.3|10|
 
-### loot
-50%: 10 coins or repairs and 20% of 1 [[boost]]
+loot:
++ 50%: 10 [[coins]] or [[repairs]] and 20% of 1 [[boost]]
++ 50%: 1 [[coin]] and 1 [[repair]]
 
-50%: 1 coin and 1 repair
-
-## enemy 5
+## Cannon
 [[https://github.com/wallegame/spaceshooter/blob/master/wiki/wiki_enemy5.png|alt=enemy5]]
 
 Slow but strong enemy. Shoots fast bullets in player direction. 
@@ -57,7 +54,6 @@ Slow but strong enemy. Shoots fast bullets in player direction.
 |---|---|---|
 |1,5%|0.6|150|
 
-### loot
-20%: 1 [[strength]]
-
-80%: 4 coins
+loot:
++ 20%: 1 [[strength]]
++ 80%: 4 [[coins]]
