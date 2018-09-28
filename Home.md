@@ -1,4 +1,4 @@
 information about:
 
 + [[enemies]]
-+ [[powerups]]
++ [[items]]
