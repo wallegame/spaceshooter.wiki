@@ -1,4 +1,4 @@
-information about:
+Information about:
 
 + [[Enemies]]
 + [[Items]]
