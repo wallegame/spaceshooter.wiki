@@ -2,5 +2,6 @@
 
  + [[Enemies]]
  + [[Items]]
+ + [[Planned features]]
 
 </p></details>
