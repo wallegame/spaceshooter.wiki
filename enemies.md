@@ -15,9 +15,7 @@ Most basic enemy in the game. Shoots 2 bullets forward.
 |---|---|---|
 |8%|0.2|100|
 
-loot:
-+ 10%: 8 [[coins]] or [[repairs]]
-+ 90%: 1 [[coin]] or [[repair]]
+drops [[coins|items#coins]] or [[repairs|items#repairs]]
 
 ## Spreader
 [[https://github.com/wallegame/spaceshooter/blob/master/wiki/wiki_enemy2.png|alt=enemy2]]
@@ -28,9 +26,7 @@ Fast enemy. Shoots lots of bullets horizontally.
 |---|---|---|
 |4%|0.2|8|
 
-loot:
-+ 50%: 1 [[boost]]
-+ 50%: 2 [[coins]]
+drops [[boost|items#boost]] or coins
 
 ## Divers
 [[https://github.com/wallegame/spaceshooter/blob/master/wiki/wiki_enemy3-4.png|alt=enemies 3 4]]
@@ -41,9 +37,7 @@ This enemies only spawn together. They shoot lots of bullets forward.
 |---|---|---|
 |1%|0.3|10|
 
-loot:
-+ 50%: 10 [[coins]] or [[repairs]] and 20% of 1 [[boost]]
-+ 50%: 1 [[coin]] and 1 [[repair]]
+drops coins or repairs or [[boost|items#boost]]
 
 ## Cannon
 [[https://github.com/wallegame/spaceshooter/blob/master/wiki/wiki_enemy5.png|alt=enemy5]]
@@ -54,6 +48,16 @@ Slow but strong enemy. Shoots fast bullets in player direction.
 |---|---|---|
 |1,5%|0.6|150|
 
-loot:
-+ 20%: 1 [[strength]]
-+ 80%: 4 [[coins]]
+drops [[strength|items#strength]] or coins
+
+## Chaser
+[[https://github.com/wallegame/spaceshooter/blob/master/wiki/wiki_enemy6.png|alt=enemy6]]
+
+Shoots 8 fast bullets in player direction then reload them after 100 frames.
+
+|spawn chance|damage per bullet|reload per bullet|total damage|total reload|
+|---|---|---|---|---|
+|5%|0.06|5|0.48|100|
+
+drops [[chaser|items#chaser]] or coins
+
