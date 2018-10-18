@@ -20,3 +20,8 @@ This powerup make the player fire 125% faster first time, 133% second, 150% thir
 [[https://github.com/wallegame/spaceshooter/blob/master/wiki/wiki_strength.png|alt=strength]]
 
 Increase player's damage by 2.
+
+## Chaser
+[[https://github.com/wallegame/spaceshooter/blob/master/wiki/wiki_chaser.png|alt=chaser]]
+
+Adds a weapon that shoots 2 bullets in the direction of a random enemy. Is affected by Boost, but not by Strength. Lasts 30 seconds instead of 15 seconds.
